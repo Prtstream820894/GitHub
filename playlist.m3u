@@ -1,3 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="" group-title="Touchcric Live",New Zealand vs India Live 2nd Test · 27 Nov–1 Dec 2026 · Christchurch
-https://tgs5.myturn1.top:8088/mobile/stream1_160p/playlist.m3u8?id=1&pk=970ed86f3dc04ec5bb88e57fc4e4eabcf2af1b2894d785343ce2e4a4675f8a316cb32d9a0cf97a82052805405cf8834005dcf41c7c99ed763d0954818e0b0895
+https://mun03.myturn1.top:8088/live/webcricn04/playlist.m3u8?id=114607&pk=10559f7b27a8b37c9fb09b5ffdb9582f905cdf097819bd02849187a88104990814e2a040fec71280390a035ddb3fd726d8dff497e7473efeb38b69dbbce798b8
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs England Live 4th T20I · 29 November 2026 · Sydney
+https://tgs5.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=10559f7b27a8b37c9fb09b5ffdb9582f905cdf097819bd02849187a88104990814e2a040fec71280390a035ddb3fd726d8dff497e7473efeb38b69dbbce798b8
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Pakistan vs Sri Lanka Live Final · 29 November 2026 · Qatar
+https://tgs5.myturn1.top:8088/mobile/stream7_160p/playlist.m3u8?id=25&pk=10559f7b27a8b37c9fb09b5ffdb9582f905cdf097819bd02849187a88104990814e2a040fec71280390a035ddb3fd726d8dff497e7473efeb38b69dbbce798b8
