@@ -1,5 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",New Zealand vs India Live 2nd Test · 27 Nov–1 Dec 2026 · Christchurch
-https://mun01.myturn1.top:8088/live/webcricn04/playlist.m3u8?id=114607&pk=cb8aea5b7d6acba41e06b934493d7a2735d14cd4a067423041068761fed63caf14e2a040fec71280390a035ddb3fd726d8dff497e7473efeb38b69dbbce798b8
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Pakistan vs Sri Lanka Live Final · 29 November 2026 · Qatar
-https://tgs5.myturn1.top:8088/mobile/stream7_160p/playlist.m3u8?id=25&pk=cb8aea5b7d6acba41e06b934493d7a2735d14cd4a067423041068761fed63caf14e2a040fec71280390a035ddb3fd726d8dff497e7473efeb38b69dbbce798b8
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",New Zealand vs India Live 2nd Test · 27 November–1 December 2026 · Christchurch
+https://tgs5.myturn1.top:8088/mobile/stream1_160p/playlist.m3u8?id=1&pk=78bbab2742367d0c907e4d00a6f4ccfd4e426671671ae2802b3baa78376432ae9cb188f447fd28801ff5cc47099d0bc1ce1c9a507e522437c7e40b4c4a32be84
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs England Upcoming 5th T20I · 2 December 2026 · Canberra
+https://tgs5.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=78bbab2742367d0c907e4d00a6f4ccfd4e426671671ae2802b3baa78376432ae9cb188f447fd28801ff5cc47099d0bc1ce1c9a507e522437c7e40b4c4a32be84
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs Bangladesh Upcoming 1st ODI · 1 December 2026 · East London
+https://tgs5.myturn1.top:8088/mobile/stream4_160p/playlist.m3u8?id=13&pk=78bbab2742367d0c907e4d00a6f4ccfd4e426671671ae2802b3baa78376432ae9cb188f447fd28801ff5cc47099d0bc1ce1c9a507e522437c7e40b4c4a32be84
