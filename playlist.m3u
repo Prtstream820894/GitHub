@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs Bangladesh Live 3rd ODI · 7 December 2026 · Cape Town
-https://tgs5.myturn1.top:8088/mobile/stream4_160p/playlist.m3u8?id=13&pk=ee6a59d30ded8400f10cd4f2f4f5f68e2cd1cf6148f530bdb9336ed0aac9f237e19a9bb98e238a0e8ae6b0fe61f9e2f70e652a7b08fea6584e33c5e1bed5f7a1
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",International League T20 Live Match 22 · 7 December 2026 · Abu Dhabi
-https://tgs5.myturn1.top:8088/mobile/stream1_160p/playlist.m3u8?id=1&pk=ee6a59d30ded8400f10cd4f2f4f5f68e2cd1cf6148f530bdb9336ed0aac9f237e19a9bb98e238a0e8ae6b0fe61f9e2f70e652a7b08fea6584e33c5e1bed5f7a1
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",International League T20 Upcoming Match 23 · Today 14:30 GMT · Dubai
+https://tgs5.myturn1.top:8088/mobile/stream1_160p/playlist.m3u8?id=1&pk=df6e1cba0281ffd5ebd18301217b7fb650423255ba54ddcc453f9ef2256d913fb393b8ac7e6268fad0094c800651ee91e4f3f8155740d83b8131fb92b660b65e
 #EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Upcoming 1st Test · 9–13 December 2026 · Perth
-https://tgs5.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=ee6a59d30ded8400f10cd4f2f4f5f68e2cd1cf6148f530bdb9336ed0aac9f237e19a9bb98e238a0e8ae6b0fe61f9e2f70e652a7b08fea6584e33c5e1bed5f7a1
+https://tgs5.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=df6e1cba0281ffd5ebd18301217b7fb650423255ba54ddcc453f9ef2256d913fb393b8ac7e6268fad0094c800651ee91e4f3f8155740d83b8131fb92b660b65e
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs Bangladesh Upcoming 1st T20I · 10 December 2026 · Kimberley
+https://tgs5.myturn1.top:8088/mobile/stream4_160p/playlist.m3u8?id=13&pk=df6e1cba0281ffd5ebd18301217b7fb650423255ba54ddcc453f9ef2256d913fb393b8ac7e6268fad0094c800651ee91e4f3f8155740d83b8131fb92b660b65e
