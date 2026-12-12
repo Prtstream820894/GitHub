@@ -1,7 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Live · Day 3 1st Test · 9–13 December 2026 · Perth
-https://pun02.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=2cb71ec2fb16375ad5093f4f40257778518ba8086ea8ce17ac0a61b1fbfae99f44d16f755daeed4eb669a2eef99d4c36e0bf823cd602946275ef9d705367cd16
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",International League T20 Upcoming Match 26 · Today 14:30 GMT · Sharjah
-https://pun02.myturn1.top:8088/mobile/stream1_160p/playlist.m3u8?id=1&pk=2cb71ec2fb16375ad5093f4f40257778518ba8086ea8ce17ac0a61b1fbfae99f44d16f755daeed4eb669a2eef99d4c36e0bf823cd602946275ef9d705367cd16
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs Bangladesh Upcoming 2nd T20I · 12 December 2026 · Benoni
-https://pun02.myturn1.top:8088/mobile/stream4_160p/playlist.m3u8?id=13&pk=2cb71ec2fb16375ad5093f4f40257778518ba8086ea8ce17ac0a61b1fbfae99f44d16f755daeed4eb669a2eef99d4c36e0bf823cd602946275ef9d705367cd16
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Live · Day 4 1st Test · 9–13 December 2026 · Perth
+https://pun02.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=46898c7efa0fa9a80efb4242f4f3972b44247b233db3716dfd4faba82563fd78a29fa86e4c123824d639cf9b801fee205bf7ad6a5489daa8f7027fa8038093f6
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",International League T20 Upcoming Match 27 · Today 14:30 GMT · Dubai
+https://pun02.myturn1.top:8088/mobile/stream2_160p/playlist.m3u8?id=5&pk=46898c7efa0fa9a80efb4242f4f3972b44247b233db3716dfd4faba82563fd78a29fa86e4c123824d639cf9b801fee205bf7ad6a5489daa8f7027fa8038093f6
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs Bangladesh Upcoming 2nd T20I · Today 16:00 GMT · Benoni
+https://pun02.myturn1.top:8088/mobile/stream4_160p/playlist.m3u8?id=13&pk=46898c7efa0fa9a80efb4242f4f3972b44247b233db3716dfd4faba82563fd78a29fa86e4c123824d639cf9b801fee205bf7ad6a5489daa8f7027fa8038093f6
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",India vs Sri Lanka Upcoming 1st ODI · 13 December 2026 · Visakhapatnam
+https://pun02.myturn1.top:8088/mobile/stream1_160p/playlist.m3u8?id=1&pk=46898c7efa0fa9a80efb4242f4f3972b44247b233db3716dfd4faba82563fd78a29fa86e4c123824d639cf9b801fee205bf7ad6a5489daa8f7027fa8038093f6
