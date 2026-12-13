@@ -1,9 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs Bangladesh Live 2nd T20I · 12 December 2026 · Benoni
-https://pun02.myturn1.top:8088/mobile/stream4_160p/playlist.m3u8?id=13&pk=6498478ed4292cd8db3073e371382742ede3e538f5de1364ebdd33a2c7fdf6cea29fa86e4c123824d639cf9b801fee205bf7ad6a5489daa8f7027fa8038093f6
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Stumps · Day 4 1st Test · 9–13 December 2026 · Perth
-https://pun02.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=6498478ed4292cd8db3073e371382742ede3e538f5de1364ebdd33a2c7fdf6cea29fa86e4c123824d639cf9b801fee205bf7ad6a5489daa8f7027fa8038093f6
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",International League T20 Live Match 27 · 12 December 2026 · Dubai
-https://pun02.myturn1.top:8088/mobile/stream2_160p/playlist.m3u8?id=5&pk=6498478ed4292cd8db3073e371382742ede3e538f5de1364ebdd33a2c7fdf6cea29fa86e4c123824d639cf9b801fee205bf7ad6a5489daa8f7027fa8038093f6
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",India vs Sri Lanka Upcoming 1st ODI · 13 December 2026 · Visakhapatnam
-https://pun02.myturn1.top:8088/mobile/stream1_160p/playlist.m3u8?id=1&pk=6498478ed4292cd8db3073e371382742ede3e538f5de1364ebdd33a2c7fdf6cea29fa86e4c123824d639cf9b801fee205bf7ad6a5489daa8f7027fa8038093f6
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",India vs Sri Lanka Live 1st ODI · Today 08:30 GMT · Visakhapatnam
+https://pun02.myturn1.top:8088/mobile/stream1_160p/playlist.m3u8?id=1&pk=03fa2581e87e3bca6d0f93ea74456ea382d97abd21adc7b909855347b199dfa8665c14f581e6949429afa95acc0886394f921b1d393c679f2309d591ef30489b
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Live · Day 5 1st Test · 9–13 December 2026 · Perth
+https://pun02.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=03fa2581e87e3bca6d0f93ea74456ea382d97abd21adc7b909855347b199dfa8665c14f581e6949429afa95acc0886394f921b1d393c679f2309d591ef30489b
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs Bangladesh Upcoming 3rd T20I · Today 16:00 GMT · Centurion
+https://pun02.myturn1.top:8088/mobile/stream4_160p/playlist.m3u8?id=13&pk=03fa2581e87e3bca6d0f93ea74456ea382d97abd21adc7b909855347b199dfa8665c14f581e6949429afa95acc0886394f921b1d393c679f2309d591ef30489b
