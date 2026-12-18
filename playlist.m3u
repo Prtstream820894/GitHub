@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Live · Day 2 2nd Test · 17–21 December 2026 · Adelaide
-https://pun02.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=224c6c7c521ca482f4ac73af826c44d46446377517828e0482e301295c09067b470e0a6b167cdbe113ca9a6f0b379d4d9e34ea62592f82a27acd59a3ad462546
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs England Stumps · Day 1 1st Test · 17–21 December 2026 · Johannesburg
-https://pun02.myturn1.top:8088/mobile/stream2_160p/playlist.m3u8?id=5&pk=224c6c7c521ca482f4ac73af826c44d46446377517828e0482e301295c09067b470e0a6b167cdbe113ca9a6f0b379d4d9e34ea62592f82a27acd59a3ad462546
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Big Bash League Upcoming Match 5 · Today 08:15 GMT · Melbourne
-https://pun02.myturn1.top:8088/mobile/stream4_160p/playlist.m3u8?id=13&pk=224c6c7c521ca482f4ac73af826c44d46446377517828e0482e301295c09067b470e0a6b167cdbe113ca9a6f0b379d4d9e34ea62592f82a27acd59a3ad462546
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Stumps · Day 2 2nd Test · 17–21 December 2026 · Adelaide
+https://pun02.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=9263d05a46ac72154fbb825e430e041b15de92afe108d2ffb295c6d15bb952b0470e0a6b167cdbe113ca9a6f0b379d4d9e34ea62592f82a27acd59a3ad462546
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs England Live · Day 2 1st Test · 17–21 December 2026 · Johannesburg
+https://pun02.myturn1.top:8088/mobile/stream2_160p/playlist.m3u8?id=5&pk=9263d05a46ac72154fbb825e430e041b15de92afe108d2ffb295c6d15bb952b0470e0a6b167cdbe113ca9a6f0b379d4d9e34ea62592f82a27acd59a3ad462546
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Big Bash League Live Match 5 · 18 December 2026 · Melbourne
+https://pun02.myturn1.top:8088/mobile/stream4_160p/playlist.m3u8?id=13&pk=9263d05a46ac72154fbb825e430e041b15de92afe108d2ffb295c6d15bb952b0470e0a6b167cdbe113ca9a6f0b379d4d9e34ea62592f82a27acd59a3ad462546
