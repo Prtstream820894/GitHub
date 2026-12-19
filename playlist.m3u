@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",India vs Sri Lanka Live 3rd ODI · Today 08:30 GMT · Ahmedabad
-https://pun02.myturn1.top:8088/mobile/stream1_160p/playlist.m3u8?id=1&pk=78bbab2742367d0c907e4d00a6f4ccfd4e426671671ae2802b3baa78376432ae47de130c93a32e5cda9e2d338e7a55724cec90dec6d9a75d53f12f5d193b2f61
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Live · Day 3 2nd Test · 17–21 December 2026 · Adelaide
-https://pun02.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=78bbab2742367d0c907e4d00a6f4ccfd4e426671671ae2802b3baa78376432ae47de130c93a32e5cda9e2d338e7a55724cec90dec6d9a75d53f12f5d193b2f61
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",India vs Sri Lanka Live 3rd ODI · 19 December 2026 · Ahmedabad
+https://pun02.myturn1.top:8088/mobile/stream1_160p/playlist.m3u8?id=1&pk=1d90af09f887494ad65fa4e282607b95a73fdcb5e7851b9a220872043252632847de130c93a32e5cda9e2d338e7a55724cec90dec6d9a75d53f12f5d193b2f61
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Stumps · Day 3 2nd Test · 17–21 December 2026 · Adelaide
+https://pun02.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=1d90af09f887494ad65fa4e282607b95a73fdcb5e7851b9a220872043252632847de130c93a32e5cda9e2d338e7a55724cec90dec6d9a75d53f12f5d193b2f61
 #EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs England Live · Day 3 1st Test · 17–21 December 2026 · Johannesburg
-https://pun02.myturn1.top:8088/mobile/stream2_160p/playlist.m3u8?id=5&pk=78bbab2742367d0c907e4d00a6f4ccfd4e426671671ae2802b3baa78376432ae47de130c93a32e5cda9e2d338e7a55724cec90dec6d9a75d53f12f5d193b2f61
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Big Bash League Live Match 6 · 19 December 2026 · Sydney
-https://pun02.myturn1.top:8088/mobile/stream4_160p/playlist.m3u8?id=13&pk=78bbab2742367d0c907e4d00a6f4ccfd4e426671671ae2802b3baa78376432ae47de130c93a32e5cda9e2d338e7a55724cec90dec6d9a75d53f12f5d193b2f61
+https://pun02.myturn1.top:8088/mobile/stream2_160p/playlist.m3u8?id=5&pk=1d90af09f887494ad65fa4e282607b95a73fdcb5e7851b9a220872043252632847de130c93a32e5cda9e2d338e7a55724cec90dec6d9a75d53f12f5d193b2f61
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Big Bash League Upcoming Match 7 · 20 December 2026 · Perth
+https://pun02.myturn1.top:8088/mobile/stream5_160p/playlist.m3u8?id=17&pk=1d90af09f887494ad65fa4e282607b95a73fdcb5e7851b9a220872043252632847de130c93a32e5cda9e2d338e7a55724cec90dec6d9a75d53f12f5d193b2f61
