@@ -1,3 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Live · Day 1 3rd Test · 26–30 December 2026 · Melbourne
-https://mun300.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=33636c5cb852bce71715002b344b8c66248c7ff413969a01886a3ce1e93700d12fb292e4c5dceb7934e89b7a1eae0196759704f3c3eafc69034e898d4e5f4d3b
+https://mun300.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=ecf11a2f03ece15279db3b295188189d387fab5d11cf0936d43650da45ed69ce2fb292e4c5dceb7934e89b7a1eae0196759704f3c3eafc69034e898d4e5f4d3b
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs England Live 2nd Test · Today 08:00 GMT · Centurion
+https://mun300.myturn1.top:8088/mobile/stream2_160p/playlist.m3u8?id=5&pk=ecf11a2f03ece15279db3b295188189d387fab5d11cf0936d43650da45ed69ce2fb292e4c5dceb7934e89b7a1eae0196759704f3c3eafc69034e898d4e5f4d3b
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Big Bash League Live Match 12 · Today 07:05 GMT · Sydney
+https://mun300.myturn1.top:8088/mobile/stream5_160p/playlist.m3u8?id=17&pk=ecf11a2f03ece15279db3b295188189d387fab5d11cf0936d43650da45ed69ce2fb292e4c5dceb7934e89b7a1eae0196759704f3c3eafc69034e898d4e5f4d3b
