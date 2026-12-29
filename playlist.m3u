@@ -1,5 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs England Stumps · Day 3 2nd Test · 26–30 December 2026 · Centurion
-https://mun003.myturn1.top:8088/mobile/stream2_160p/playlist.m3u8?id=5&pk=a365ecb6b996fdcd97ac94fe50a098d80d949883501f2d02b0074cdcea45133163d329c5e99a357cc7eac10a40c8a4b8beb58fad49bee7cfc587fbeb46b22e05
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Live · Day 4 3rd Test · 26–30 December 2026 · Melbourne
-https://mun003.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=a365ecb6b996fdcd97ac94fe50a098d80d949883501f2d02b0074cdcea45133163d329c5e99a357cc7eac10a40c8a4b8beb58fad49bee7cfc587fbeb46b22e05
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs England Live · Day 4 2nd Test · 26–30 December 2026 · Centurion
+https://mun003.myturn1.top:8088/mobile/stream2_160p/playlist.m3u8?id=5&pk=95d0817de63c34e5087b10cfd0c450c52bd85dbf43193ed54617a60a2df8a6d463d329c5e99a357cc7eac10a40c8a4b8beb58fad49bee7cfc587fbeb46b22e05
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Stumps · Day 4 3rd Test · 26–30 December 2026 · Melbourne
+https://mun003.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=95d0817de63c34e5087b10cfd0c450c52bd85dbf43193ed54617a60a2df8a6d463d329c5e99a357cc7eac10a40c8a4b8beb58fad49bee7cfc587fbeb46b22e05
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Big Bash League Live Match 16 · 29 December 2026 · Hobart
+https://mun003.myturn1.top:8088/mobile/stream5_160p/playlist.m3u8?id=17&pk=95d0817de63c34e5087b10cfd0c450c52bd85dbf43193ed54617a60a2df8a6d463d329c5e99a357cc7eac10a40c8a4b8beb58fad49bee7cfc587fbeb46b22e05
