@@ -1,5 +1,3 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Live · Day 5 3rd Test · 26–30 December 2026 · Melbourne
-https://mun003.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=49a2c7ed44be3a817d9c71a5f81344a86401955709632ec2d1bf7ee056d4e9d11fa9024b0041fc9cd9a2fb471f6c979839dd1c9a6a65055a9bd96d55b5b0111a
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Big Bash League Live Match 17 · Today 08:15 GMT · Perth
-https://mun003.myturn1.top:8088/mobile/stream5_160p/playlist.m3u8?id=17&pk=49a2c7ed44be3a817d9c71a5f81344a86401955709632ec2d1bf7ee056d4e9d11fa9024b0041fc9cd9a2fb471f6c979839dd1c9a6a65055a9bd96d55b5b0111a
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Big Bash League Upcoming Match 18 · 31 December 2026 · Adelaide
+https://mun003.myturn1.top:8088/mobile/stream5_160p/playlist.m3u8?id=17&pk=b813bd6da581351103f862b66adad42e25d68963b3c6b5736130891aee744a371fa9024b0041fc9cd9a2fb471f6c979839dd1c9a6a65055a9bd96d55b5b0111a
