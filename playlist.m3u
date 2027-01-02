@@ -1,3 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Big Bash League Live Match 20 · 1 January 2027 · Brisbane
-https://mun003.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=5be887f51f24b50949c88d538d7d23e898b73fc99348ce3237fe1135c3fb82152a9f67bf6364795f8b5f3d10beabe3c9df2f5e518b4661d67d25269388e67d8f
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Big Bash League Upcoming Match 21 · Today 08:15 GMT · Sydney
+https://mun003.myturn1.top:8088/mobile/stream5_160p/playlist.m3u8?id=17&pk=c542ba0588152122987011738b210db988bc428526ef5c0ea6b6bb442445f86a281ca6a6e0f190698bbf7d88505030c59eb2acf311a3ad8439a686a66999dce8
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",South Africa vs England Upcoming 3rd Test · 3–7 January 2027 · Cape Town
+https://mun003.myturn1.top:8088/mobile/stream2_160p/playlist.m3u8?id=5&pk=c542ba0588152122987011738b210db988bc428526ef5c0ea6b6bb442445f86a281ca6a6e0f190698bbf7d88505030c59eb2acf311a3ad8439a686a66999dce8
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",India vs Zimbabwe Upcoming 1st ODI · 3 January 2027 · Kolkata
+https://mun003.myturn1.top:8088/mobile/stream1_160p/playlist.m3u8?id=1&pk=c542ba0588152122987011738b210db988bc428526ef5c0ea6b6bb442445f86a281ca6a6e0f190698bbf7d88505030c59eb2acf311a3ad8439a686a66999dce8
+#EXTINF:-1 tvg-logo="" group-title="Touchcric Live",Australia vs New Zealand Upcoming 4th Test · 4–8 January 2027 · Sydney
+https://mun003.myturn1.top:8088/mobile/stream3_160p/playlist.m3u8?id=9&pk=c542ba0588152122987011738b210db988bc428526ef5c0ea6b6bb442445f86a281ca6a6e0f190698bbf7d88505030c59eb2acf311a3ad8439a686a66999dce8
